@@ -1,6 +1,78 @@
 [
   {
     "torneo": "Premier League",
+    "local": "Hull City",
+    "visitante": "Leeds United",
+    "cuota_local": "5.00",
+    "cuota_empate": "3.55",
+    "cuota_visitante": "1.77",
+    "mejor_cuota_local": "5.00",
+    "mejor_cuota_empate": "3.55",
+    "mejor_cuota_visitante": "1.77",
+    "odds_detalle": [],
+    "odds_source": "espn",
+    "odds_verified": true,
+    "hora_partido": "14:30",
+    "fecha_partido": "2026-12-29 14:30:00",
+    "match_datetime": "2026-12-29T14:30:00-05:00",
+    "live": true,
+    "minute": "45+4",
+    "score": "0-3",
+    "status": "Halftime",
+    "time_text": "",
+    "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261229",
+    "fecha_scrape": "2026-12-29T15:31:16.921369-05:00"
+  },
+  {
+    "torneo": "Premier League",
+    "local": "Tottenham Hotspur",
+    "visitante": "Brighton & Hove Albion",
+    "cuota_local": "3.35",
+    "cuota_empate": "3.45",
+    "cuota_visitante": "2.15",
+    "mejor_cuota_local": "3.35",
+    "mejor_cuota_empate": "3.45",
+    "mejor_cuota_visitante": "2.15",
+    "odds_detalle": [],
+    "odds_source": "espn",
+    "odds_verified": true,
+    "hora_partido": "14:30",
+    "fecha_partido": "2026-12-29 14:30:00",
+    "match_datetime": "2026-12-29T14:30:00-05:00",
+    "live": true,
+    "minute": "45+2",
+    "score": "1-1",
+    "status": "Halftime",
+    "time_text": "",
+    "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261229",
+    "fecha_scrape": "2026-12-29T15:31:16.921392-05:00"
+  },
+  {
+    "torneo": "Premier League",
+    "local": "Everton",
+    "visitante": "Manchester City",
+    "cuota_local": "5.75",
+    "cuota_empate": "4.20",
+    "cuota_visitante": "1.57",
+    "mejor_cuota_local": "5.75",
+    "mejor_cuota_empate": "4.20",
+    "mejor_cuota_visitante": "1.57",
+    "odds_detalle": [],
+    "odds_source": "espn",
+    "odds_verified": true,
+    "hora_partido": "15:15",
+    "fecha_partido": "2026-12-29 15:15:00",
+    "match_datetime": "2026-12-29T15:15:00-05:00",
+    "live": true,
+    "minute": "14",
+    "score": "0-0",
+    "status": "First Half",
+    "time_text": "",
+    "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261229",
+    "fecha_scrape": "2026-12-29T15:31:16.921407-05:00"
+  },
+  {
+    "torneo": "Premier League",
     "local": "Aston Villa",
     "visitante": "Leeds United",
     "cuota_local": "",
@@ -21,7 +93,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261226",
-    "fecha_scrape": "2026-12-29T07:50:09.213512-05:00"
+    "fecha_scrape": "2026-12-29T15:31:16.359428-05:00"
   },
   {
     "torneo": "Premier League",
@@ -45,7 +117,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261226",
-    "fecha_scrape": "2026-12-29T07:50:09.213533-05:00"
+    "fecha_scrape": "2026-12-29T15:31:16.359449-05:00"
   },
   {
     "torneo": "Premier League",
@@ -69,7 +141,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261226",
-    "fecha_scrape": "2026-12-29T07:50:09.213550-05:00"
+    "fecha_scrape": "2026-12-29T15:31:16.359462-05:00"
   },
   {
     "torneo": "Premier League",
@@ -93,7 +165,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261226",
-    "fecha_scrape": "2026-12-29T07:50:09.213563-05:00"
+    "fecha_scrape": "2026-12-29T15:31:16.359477-05:00"
   },
   {
     "torneo": "Premier League",
@@ -117,7 +189,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261226",
-    "fecha_scrape": "2026-12-29T07:50:09.213577-05:00"
+    "fecha_scrape": "2026-12-29T15:31:16.359489-05:00"
   },
   {
     "torneo": "Premier League",
@@ -141,7 +213,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261226",
-    "fecha_scrape": "2026-12-29T07:50:09.213589-05:00"
+    "fecha_scrape": "2026-12-29T15:31:16.359500-05:00"
   },
   {
     "torneo": "Premier League",
@@ -165,7 +237,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261226",
-    "fecha_scrape": "2026-12-29T07:50:09.213600-05:00"
+    "fecha_scrape": "2026-12-29T15:31:16.359512-05:00"
   },
   {
     "torneo": "Premier League",
@@ -189,7 +261,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261227",
-    "fecha_scrape": "2026-12-29T07:50:09.311345-05:00"
+    "fecha_scrape": "2026-12-29T15:31:16.614810-05:00"
   },
   {
     "torneo": "Premier League",
@@ -213,7 +285,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261227",
-    "fecha_scrape": "2026-12-29T07:50:09.311366-05:00"
+    "fecha_scrape": "2026-12-29T15:31:16.614830-05:00"
   },
   {
     "torneo": "Premier League",
@@ -237,90 +309,18 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261227",
-    "fecha_scrape": "2026-12-29T07:50:09.311381-05:00"
-  },
-  {
-    "torneo": "Premier League",
-    "local": "Hull City",
-    "visitante": "Leeds United",
-    "cuota_local": "4.70",
-    "cuota_empate": "3.60",
-    "cuota_visitante": "1.80",
-    "mejor_cuota_local": "4.70",
-    "mejor_cuota_empate": "3.60",
-    "mejor_cuota_visitante": "1.80",
-    "odds_detalle": [],
-    "odds_source": "espn",
-    "odds_verified": true,
-    "hora_partido": "14:30",
-    "fecha_partido": "2026-12-29 14:30:00",
-    "match_datetime": "2026-12-29T14:30:00-05:00",
-    "live": false,
-    "minute": "0",
-    "score": "0-0",
-    "status": "Scheduled",
-    "time_text": "",
-    "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261229",
-    "fecha_scrape": "2026-12-29T07:50:09.447288-05:00"
-  },
-  {
-    "torneo": "Premier League",
-    "local": "Tottenham Hotspur",
-    "visitante": "Brighton & Hove Albion",
-    "cuota_local": "3.15",
-    "cuota_empate": "3.45",
-    "cuota_visitante": "2.25",
-    "mejor_cuota_local": "3.15",
-    "mejor_cuota_empate": "3.45",
-    "mejor_cuota_visitante": "2.25",
-    "odds_detalle": [],
-    "odds_source": "espn",
-    "odds_verified": true,
-    "hora_partido": "14:30",
-    "fecha_partido": "2026-12-29 14:30:00",
-    "match_datetime": "2026-12-29T14:30:00-05:00",
-    "live": false,
-    "minute": "0",
-    "score": "0-0",
-    "status": "Scheduled",
-    "time_text": "",
-    "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261229",
-    "fecha_scrape": "2026-12-29T07:50:09.447311-05:00"
-  },
-  {
-    "torneo": "Premier League",
-    "local": "Everton",
-    "visitante": "Manchester City",
-    "cuota_local": "5.25",
-    "cuota_empate": "4.30",
-    "cuota_visitante": "1.61",
-    "mejor_cuota_local": "5.25",
-    "mejor_cuota_empate": "4.30",
-    "mejor_cuota_visitante": "1.61",
-    "odds_detalle": [],
-    "odds_source": "espn",
-    "odds_verified": true,
-    "hora_partido": "15:15",
-    "fecha_partido": "2026-12-29 15:15:00",
-    "match_datetime": "2026-12-29T15:15:00-05:00",
-    "live": false,
-    "minute": "0",
-    "score": "0-0",
-    "status": "Scheduled",
-    "time_text": "",
-    "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261229",
-    "fecha_scrape": "2026-12-29T07:50:09.447327-05:00"
+    "fecha_scrape": "2026-12-29T15:31:16.614843-05:00"
   },
   {
     "torneo": "Premier League",
     "local": "Coventry City",
     "visitante": "Brentford",
-    "cuota_local": "4.10",
+    "cuota_local": "4.40",
     "cuota_empate": "4.10",
-    "cuota_visitante": "1.77",
-    "mejor_cuota_local": "4.10",
+    "cuota_visitante": "1.74",
+    "mejor_cuota_local": "4.40",
     "mejor_cuota_empate": "4.10",
-    "mejor_cuota_visitante": "1.77",
+    "mejor_cuota_visitante": "1.74",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -333,18 +333,18 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-29T07:50:09.539034-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.043032-05:00"
   },
   {
     "torneo": "Premier League",
     "local": "Crystal Palace",
     "visitante": "AFC Bournemouth",
-    "cuota_local": "3.55",
+    "cuota_local": "3.65",
     "cuota_empate": "3.80",
-    "cuota_visitante": "2.00",
-    "mejor_cuota_local": "3.55",
+    "cuota_visitante": "1.95",
+    "mejor_cuota_local": "3.65",
     "mejor_cuota_empate": "3.80",
-    "mejor_cuota_visitante": "2.00",
+    "mejor_cuota_visitante": "1.95",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -357,7 +357,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-29T07:50:09.539057-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.043068-05:00"
   },
   {
     "torneo": "Premier League",
@@ -365,10 +365,10 @@
     "visitante": "Arsenal",
     "cuota_local": "6.50",
     "cuota_empate": "4.50",
-    "cuota_visitante": "1.49",
+    "cuota_visitante": "1.50",
     "mejor_cuota_local": "6.50",
     "mejor_cuota_empate": "4.50",
-    "mejor_cuota_visitante": "1.49",
+    "mejor_cuota_visitante": "1.50",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -381,7 +381,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-29T07:50:09.539075-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.043085-05:00"
   },
   {
     "torneo": "Premier League",
@@ -405,18 +405,18 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-29T07:50:09.539091-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.043101-05:00"
   },
   {
     "torneo": "Premier League",
     "local": "Newcastle United",
     "visitante": "Nottingham Forest",
     "cuota_local": "2.10",
-    "cuota_empate": "3.60",
-    "cuota_visitante": "3.45",
+    "cuota_empate": "3.55",
+    "cuota_visitante": "3.40",
     "mejor_cuota_local": "2.10",
-    "mejor_cuota_empate": "3.60",
-    "mejor_cuota_visitante": "3.45",
+    "mejor_cuota_empate": "3.55",
+    "mejor_cuota_visitante": "3.40",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -429,18 +429,18 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-29T07:50:09.539106-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.043115-05:00"
   },
   {
     "torneo": "Premier League",
     "local": "Aston Villa",
     "visitante": "Liverpool",
-    "cuota_local": "2.55",
+    "cuota_local": "2.50",
     "cuota_empate": "3.90",
-    "cuota_visitante": "2.50",
-    "mejor_cuota_local": "2.55",
+    "cuota_visitante": "2.55",
+    "mejor_cuota_local": "2.50",
     "mejor_cuota_empate": "3.90",
-    "mejor_cuota_visitante": "2.50",
+    "mejor_cuota_visitante": "2.55",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -453,7 +453,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-29T07:50:09.539122-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.043129-05:00"
   },
   {
     "torneo": "Premier League",
@@ -461,10 +461,10 @@
     "visitante": "Chelsea",
     "cuota_local": "4.90",
     "cuota_empate": "4.30",
-    "cuota_visitante": "1.62",
+    "cuota_visitante": "1.65",
     "mejor_cuota_local": "4.90",
     "mejor_cuota_empate": "4.30",
-    "mejor_cuota_visitante": "1.62",
+    "mejor_cuota_visitante": "1.65",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -477,7 +477,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-29T07:50:09.539137-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.043143-05:00"
   },
   {
     "torneo": "Premier League",
@@ -501,17 +501,17 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270101",
-    "fecha_scrape": "2026-12-29T07:50:09.707142-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.362600-05:00"
   },
   {
     "torneo": "Serie A",
     "local": "Cagliari",
     "visitante": "Genoa",
-    "cuota_local": "2.65",
-    "cuota_empate": "2.85",
+    "cuota_local": "2.60",
+    "cuota_empate": "2.90",
     "cuota_visitante": "2.75",
-    "mejor_cuota_local": "2.65",
-    "mejor_cuota_empate": "2.85",
+    "mejor_cuota_local": "2.60",
+    "mejor_cuota_empate": "2.90",
     "mejor_cuota_visitante": "2.75",
     "odds_detalle": [],
     "odds_source": "espn",
@@ -525,7 +525,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-29T07:50:10.818460-05:00"
+    "fecha_scrape": "2026-12-29T15:31:18.625740-05:00"
   },
   {
     "torneo": "Premier League",
@@ -549,16 +549,16 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-29T07:50:09.822544-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.534581-05:00"
   },
   {
     "torneo": "Serie A",
     "local": "Fiorentina",
     "visitante": "Lazio",
-    "cuota_local": "3.20",
+    "cuota_local": "3.25",
     "cuota_empate": "3.65",
     "cuota_visitante": "1.95",
-    "mejor_cuota_local": "3.20",
+    "mejor_cuota_local": "3.25",
     "mejor_cuota_empate": "3.65",
     "mejor_cuota_visitante": "1.95",
     "odds_detalle": [],
@@ -573,18 +573,18 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-29T07:50:10.818485-05:00"
+    "fecha_scrape": "2026-12-29T15:31:18.625763-05:00"
   },
   {
     "torneo": "Serie A",
     "local": "Torino",
     "visitante": "Venezia",
     "cuota_local": "2.20",
-    "cuota_empate": "3.15",
-    "cuota_visitante": "3.10",
+    "cuota_empate": "3.10",
+    "cuota_visitante": "3.15",
     "mejor_cuota_local": "2.20",
-    "mejor_cuota_empate": "3.15",
-    "mejor_cuota_visitante": "3.10",
+    "mejor_cuota_empate": "3.10",
+    "mejor_cuota_visitante": "3.15",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -597,7 +597,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-29T07:50:10.818502-05:00"
+    "fecha_scrape": "2026-12-29T15:31:18.625781-05:00"
   },
   {
     "torneo": "Premier League",
@@ -621,7 +621,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-29T07:50:09.822568-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.534607-05:00"
   },
   {
     "torneo": "Premier League",
@@ -645,7 +645,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-29T07:50:09.822585-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.534625-05:00"
   },
   {
     "torneo": "Premier League",
@@ -669,7 +669,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-29T07:50:09.822601-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.534640-05:00"
   },
   {
     "torneo": "Premier League",
@@ -693,7 +693,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-29T07:50:09.822616-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.534655-05:00"
   },
   {
     "torneo": "Premier League",
@@ -717,7 +717,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-29T07:50:09.822630-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.534670-05:00"
   },
   {
     "torneo": "Serie A",
@@ -741,7 +741,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-29T07:50:10.818518-05:00"
+    "fecha_scrape": "2026-12-29T15:31:18.625796-05:00"
   },
   {
     "torneo": "Premier League",
@@ -765,16 +765,16 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-29T07:50:09.822643-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.534684-05:00"
   },
   {
     "torneo": "Serie A",
     "local": "Monza",
     "visitante": "AC Milan",
-    "cuota_local": "4.30",
+    "cuota_local": "4.40",
     "cuota_empate": "3.70",
     "cuota_visitante": "1.69",
-    "mejor_cuota_local": "4.30",
+    "mejor_cuota_local": "4.40",
     "mejor_cuota_empate": "3.70",
     "mejor_cuota_visitante": "1.69",
     "odds_detalle": [],
@@ -789,7 +789,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-29T07:50:10.818533-05:00"
+    "fecha_scrape": "2026-12-29T15:31:18.625811-05:00"
   },
   {
     "torneo": "Serie A",
@@ -813,7 +813,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-29T07:50:11.005387-05:00"
+    "fecha_scrape": "2026-12-29T15:31:18.755372-05:00"
   },
   {
     "torneo": "Premier League",
@@ -837,7 +837,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-29T07:50:09.912797-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.621617-05:00"
   },
   {
     "torneo": "Serie A",
@@ -845,10 +845,10 @@
     "visitante": "Lecce",
     "cuota_local": "1.25",
     "cuota_empate": "5.75",
-    "cuota_visitante": "8.50",
+    "cuota_visitante": "9.00",
     "mejor_cuota_local": "1.25",
     "mejor_cuota_empate": "5.75",
-    "mejor_cuota_visitante": "8.50",
+    "mejor_cuota_visitante": "9.00",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -861,7 +861,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-29T07:50:11.005410-05:00"
+    "fecha_scrape": "2026-12-29T15:31:18.755395-05:00"
   },
   {
     "torneo": "Serie A",
@@ -885,7 +885,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-29T07:50:11.005427-05:00"
+    "fecha_scrape": "2026-12-29T15:31:18.755411-05:00"
   },
   {
     "torneo": "Premier League",
@@ -909,7 +909,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-29T07:50:09.912820-05:00"
+    "fecha_scrape": "2026-12-29T15:31:17.621641-05:00"
   },
   {
     "torneo": "Serie A",
@@ -933,7 +933,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-29T07:50:11.005442-05:00"
+    "fecha_scrape": "2026-12-29T15:31:18.755426-05:00"
   },
   {
     "torneo": "Serie A",
@@ -957,6 +957,6 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-29T07:50:11.005456-05:00"
+    "fecha_scrape": "2026-12-29T15:31:18.755439-05:00"
   }
 ]
