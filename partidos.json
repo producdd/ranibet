@@ -21,7 +21,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261227",
-    "fecha_scrape": "2026-12-30T17:22:39.795971-05:00"
+    "fecha_scrape": "2026-12-30T21:53:07.647246-05:00"
   },
   {
     "torneo": "Premier League",
@@ -45,7 +45,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261227",
-    "fecha_scrape": "2026-12-30T17:22:39.795991-05:00"
+    "fecha_scrape": "2026-12-30T21:53:07.647264-05:00"
   },
   {
     "torneo": "Premier League",
@@ -69,7 +69,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261227",
-    "fecha_scrape": "2026-12-30T17:22:39.796004-05:00"
+    "fecha_scrape": "2026-12-30T21:53:07.647277-05:00"
   },
   {
     "torneo": "Premier League",
@@ -93,7 +93,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261229",
-    "fecha_scrape": "2026-12-30T17:22:40.108841-05:00"
+    "fecha_scrape": "2026-12-30T21:53:07.930257-05:00"
   },
   {
     "torneo": "Premier League",
@@ -117,7 +117,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261229",
-    "fecha_scrape": "2026-12-30T17:22:40.108859-05:00"
+    "fecha_scrape": "2026-12-30T21:53:07.930275-05:00"
   },
   {
     "torneo": "Premier League",
@@ -141,7 +141,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261229",
-    "fecha_scrape": "2026-12-30T17:22:40.108871-05:00"
+    "fecha_scrape": "2026-12-30T21:53:07.930286-05:00"
   },
   {
     "torneo": "Premier League",
@@ -165,7 +165,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-30T17:22:40.241456-05:00"
+    "fecha_scrape": "2026-12-30T21:53:07.998870-05:00"
   },
   {
     "torneo": "Premier League",
@@ -189,7 +189,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-30T17:22:40.241474-05:00"
+    "fecha_scrape": "2026-12-30T21:53:07.998887-05:00"
   },
   {
     "torneo": "Premier League",
@@ -213,7 +213,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-30T17:22:40.241486-05:00"
+    "fecha_scrape": "2026-12-30T21:53:07.998898-05:00"
   },
   {
     "torneo": "Premier League",
@@ -237,7 +237,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-30T17:22:40.241497-05:00"
+    "fecha_scrape": "2026-12-30T21:53:07.998909-05:00"
   },
   {
     "torneo": "Premier League",
@@ -261,7 +261,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-30T17:22:40.241509-05:00"
+    "fecha_scrape": "2026-12-30T21:53:07.998919-05:00"
   },
   {
     "torneo": "Premier League",
@@ -285,7 +285,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-30T17:22:40.241520-05:00"
+    "fecha_scrape": "2026-12-30T21:53:07.998929-05:00"
   },
   {
     "torneo": "Premier League",
@@ -309,17 +309,17 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2026-12-30T17:22:40.241531-05:00"
+    "fecha_scrape": "2026-12-30T21:53:07.998939-05:00"
   },
   {
     "torneo": "Premier League",
     "local": "Leeds United",
     "visitante": "Everton",
-    "cuota_local": "1.80",
-    "cuota_empate": "3.65",
+    "cuota_local": "1.83",
+    "cuota_empate": "3.55",
     "cuota_visitante": "4.60",
-    "mejor_cuota_local": "1.80",
-    "mejor_cuota_empate": "3.65",
+    "mejor_cuota_local": "1.83",
+    "mejor_cuota_empate": "3.55",
     "mejor_cuota_visitante": "4.60",
     "odds_detalle": [],
     "odds_source": "espn",
@@ -333,7 +333,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270101",
-    "fecha_scrape": "2026-12-30T17:22:40.655518-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.140785-05:00"
   },
   {
     "torneo": "Serie A",
@@ -357,7 +357,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-30T17:22:42.541213-05:00"
+    "fecha_scrape": "2026-12-30T21:53:09.859726-05:00"
   },
   {
     "torneo": "Premier League",
@@ -381,7 +381,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-30T17:22:40.920846-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.375735-05:00"
   },
   {
     "torneo": "Serie A",
@@ -405,7 +405,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-30T17:22:42.541236-05:00"
+    "fecha_scrape": "2026-12-30T21:53:09.859747-05:00"
   },
   {
     "torneo": "Serie A",
@@ -429,7 +429,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-30T17:22:42.541251-05:00"
+    "fecha_scrape": "2026-12-30T21:53:09.859760-05:00"
   },
   {
     "torneo": "Premier League",
@@ -453,7 +453,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-30T17:22:40.920868-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.375756-05:00"
   },
   {
     "torneo": "Premier League",
@@ -477,7 +477,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-30T17:22:40.920902-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.375771-05:00"
   },
   {
     "torneo": "Premier League",
@@ -485,10 +485,10 @@
     "visitante": "Coventry City",
     "cuota_local": "1.26",
     "cuota_empate": "6.50",
-    "cuota_visitante": "9.50",
+    "cuota_visitante": "10.00",
     "mejor_cuota_local": "1.26",
     "mejor_cuota_empate": "6.50",
-    "mejor_cuota_visitante": "9.50",
+    "mejor_cuota_visitante": "10.00",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -501,18 +501,18 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-30T17:22:40.920917-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.375784-05:00"
   },
   {
     "torneo": "Premier League",
     "local": "Nottingham Forest",
     "visitante": "Fulham",
-    "cuota_local": "1.95",
+    "cuota_local": "1.91",
     "cuota_empate": "3.50",
-    "cuota_visitante": "4.10",
-    "mejor_cuota_local": "1.95",
+    "cuota_visitante": "4.20",
+    "mejor_cuota_local": "1.91",
     "mejor_cuota_empate": "3.50",
-    "mejor_cuota_visitante": "4.10",
+    "mejor_cuota_visitante": "4.20",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -525,7 +525,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-30T17:22:40.920931-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.375797-05:00"
   },
   {
     "torneo": "Premier League",
@@ -549,7 +549,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-30T17:22:40.920944-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.375809-05:00"
   },
   {
     "torneo": "Serie A",
@@ -573,7 +573,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-30T17:22:42.541265-05:00"
+    "fecha_scrape": "2026-12-30T21:53:09.859773-05:00"
   },
   {
     "torneo": "Premier League",
@@ -597,7 +597,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-30T17:22:40.920957-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.375821-05:00"
   },
   {
     "torneo": "Serie A",
@@ -621,7 +621,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2026-12-30T17:22:42.541280-05:00"
+    "fecha_scrape": "2026-12-30T21:53:09.859787-05:00"
   },
   {
     "torneo": "Serie A",
@@ -645,7 +645,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-30T17:22:42.817544-05:00"
+    "fecha_scrape": "2026-12-30T21:53:09.986581-05:00"
   },
   {
     "torneo": "Premier League",
@@ -669,7 +669,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-30T17:22:41.116745-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.442459-05:00"
   },
   {
     "torneo": "Serie A",
@@ -693,7 +693,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-30T17:22:42.817565-05:00"
+    "fecha_scrape": "2026-12-30T21:53:09.986603-05:00"
   },
   {
     "torneo": "Serie A",
@@ -717,7 +717,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-30T17:22:42.817580-05:00"
+    "fecha_scrape": "2026-12-30T21:53:09.986617-05:00"
   },
   {
     "torneo": "Premier League",
@@ -741,7 +741,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-30T17:22:41.116767-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.442478-05:00"
   },
   {
     "torneo": "Serie A",
@@ -765,7 +765,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-30T17:22:42.817607-05:00"
+    "fecha_scrape": "2026-12-30T21:53:09.986631-05:00"
   },
   {
     "torneo": "Serie A",
@@ -789,7 +789,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2026-12-30T17:22:42.817641-05:00"
+    "fecha_scrape": "2026-12-30T21:53:09.986644-05:00"
   },
   {
     "torneo": "Serie A",
@@ -813,7 +813,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2026-12-30T17:22:43.131008-05:00"
+    "fecha_scrape": "2026-12-30T21:53:10.304934-05:00"
   },
   {
     "torneo": "Serie A",
@@ -837,7 +837,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2026-12-30T17:22:43.131030-05:00"
+    "fecha_scrape": "2026-12-30T21:53:10.304958-05:00"
   },
   {
     "torneo": "Premier League",
@@ -861,7 +861,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2026-12-30T17:22:41.432561-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.631595-05:00"
   },
   {
     "torneo": "Premier League",
@@ -885,7 +885,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2026-12-30T17:22:41.432578-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.631611-05:00"
   },
   {
     "torneo": "Premier League",
@@ -909,7 +909,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2026-12-30T17:22:41.432590-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.631622-05:00"
   },
   {
     "torneo": "Premier League",
@@ -933,7 +933,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2026-12-30T17:22:41.432601-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.631632-05:00"
   },
   {
     "torneo": "Serie A",
@@ -957,7 +957,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2026-12-30T17:22:43.131046-05:00"
+    "fecha_scrape": "2026-12-30T21:53:10.304975-05:00"
   },
   {
     "torneo": "Premier League",
@@ -981,6 +981,6 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2026-12-30T17:22:41.432612-05:00"
+    "fecha_scrape": "2026-12-30T21:53:08.631642-05:00"
   }
 ]
