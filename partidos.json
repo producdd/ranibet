@@ -1,5 +1,53 @@
 [
   {
+    "torneo": "Serie A",
+    "local": "Fiorentina",
+    "visitante": "Lazio",
+    "cuota_local": "3.30",
+    "cuota_empate": "3.70",
+    "cuota_visitante": "1.95",
+    "mejor_cuota_local": "3.30",
+    "mejor_cuota_empate": "3.70",
+    "mejor_cuota_visitante": "1.95",
+    "odds_detalle": [],
+    "odds_source": "espn",
+    "odds_verified": true,
+    "hora_partido": "09:00",
+    "fecha_partido": "2027-01-02 09:00:00",
+    "match_datetime": "2027-01-02T09:00:00-05:00",
+    "live": true,
+    "minute": "42",
+    "score": "2-1",
+    "status": "First Half",
+    "time_text": "",
+    "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
+    "fecha_scrape": "2027-01-02T09:44:10.726586-05:00"
+  },
+  {
+    "torneo": "Serie A",
+    "local": "Torino",
+    "visitante": "Venezia",
+    "cuota_local": "2.35",
+    "cuota_empate": "3.20",
+    "cuota_visitante": "2.95",
+    "mejor_cuota_local": "2.35",
+    "mejor_cuota_empate": "3.20",
+    "mejor_cuota_visitante": "2.95",
+    "odds_detalle": [],
+    "odds_source": "espn",
+    "odds_verified": true,
+    "hora_partido": "09:00",
+    "fecha_partido": "2027-01-02 09:00:00",
+    "match_datetime": "2027-01-02T09:00:00-05:00",
+    "live": true,
+    "minute": "42",
+    "score": "1-1",
+    "status": "First Half",
+    "time_text": "",
+    "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
+    "fecha_scrape": "2027-01-02T09:44:10.726610-05:00"
+  },
+  {
     "torneo": "Premier League",
     "local": "Coventry City",
     "visitante": "Brentford",
@@ -21,7 +69,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2027-01-02T02:24:14.264944-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.614932-05:00"
   },
   {
     "torneo": "Premier League",
@@ -45,7 +93,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2027-01-02T02:24:14.264965-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.614963-05:00"
   },
   {
     "torneo": "Premier League",
@@ -69,7 +117,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2027-01-02T02:24:14.264981-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.614983-05:00"
   },
   {
     "torneo": "Premier League",
@@ -93,7 +141,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2027-01-02T02:24:14.265010-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.615005-05:00"
   },
   {
     "torneo": "Premier League",
@@ -117,7 +165,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2027-01-02T02:24:14.265023-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.615023-05:00"
   },
   {
     "torneo": "Premier League",
@@ -141,7 +189,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2027-01-02T02:24:14.265035-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.615041-05:00"
   },
   {
     "torneo": "Premier League",
@@ -165,7 +213,7 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20261230",
-    "fecha_scrape": "2027-01-02T02:24:14.265046-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.615057-05:00"
   },
   {
     "torneo": "Premier League",
@@ -189,114 +237,66 @@
     "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270101",
-    "fecha_scrape": "2027-01-02T02:24:14.406200-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.731145-05:00"
   },
   {
     "torneo": "Serie A",
     "local": "Cagliari",
     "visitante": "Genoa",
-    "cuota_local": "2.65",
-    "cuota_empate": "2.85",
-    "cuota_visitante": "2.85",
-    "mejor_cuota_local": "2.65",
-    "mejor_cuota_empate": "2.85",
-    "mejor_cuota_visitante": "2.85",
+    "cuota_local": "",
+    "cuota_empate": "",
+    "cuota_visitante": "",
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
     "odds_detalle": [],
     "odds_source": "espn",
-    "odds_verified": true,
+    "odds_verified": false,
     "hora_partido": "06:30",
     "fecha_partido": "2027-01-02 06:30:00",
     "match_datetime": "2027-01-02T06:30:00-05:00",
     "live": false,
-    "minute": "0",
-    "score": "0-0",
-    "status": "Scheduled",
+    "minute": "90+5",
+    "score": "2-1",
+    "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2027-01-02T02:24:15.470444-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.726546-05:00"
   },
   {
     "torneo": "Premier League",
     "local": "Brighton & Hove Albion",
     "visitante": "Manchester United",
-    "cuota_local": "1.77",
-    "cuota_empate": "4.10",
-    "cuota_visitante": "4.10",
-    "mejor_cuota_local": "1.77",
-    "mejor_cuota_empate": "4.10",
-    "mejor_cuota_visitante": "4.10",
+    "cuota_local": "",
+    "cuota_empate": "",
+    "cuota_visitante": "",
+    "mejor_cuota_local": "",
+    "mejor_cuota_empate": "",
+    "mejor_cuota_visitante": "",
     "odds_detalle": [],
     "odds_source": "espn",
-    "odds_verified": true,
+    "odds_verified": false,
     "hora_partido": "07:30",
     "fecha_partido": "2027-01-02 07:30:00",
     "match_datetime": "2027-01-02T07:30:00-05:00",
     "live": false,
-    "minute": "0",
-    "score": "0-0",
-    "status": "Scheduled",
+    "minute": "90+7",
+    "score": "4-2",
+    "status": "Full Time",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2027-01-02T02:24:14.491458-05:00"
-  },
-  {
-    "torneo": "Serie A",
-    "local": "Fiorentina",
-    "visitante": "Lazio",
-    "cuota_local": "3.30",
-    "cuota_empate": "3.75",
-    "cuota_visitante": "1.95",
-    "mejor_cuota_local": "3.30",
-    "mejor_cuota_empate": "3.75",
-    "mejor_cuota_visitante": "1.95",
-    "odds_detalle": [],
-    "odds_source": "espn",
-    "odds_verified": true,
-    "hora_partido": "09:00",
-    "fecha_partido": "2027-01-02 09:00:00",
-    "match_datetime": "2027-01-02T09:00:00-05:00",
-    "live": false,
-    "minute": "0",
-    "score": "0-0",
-    "status": "Scheduled",
-    "time_text": "",
-    "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2027-01-02T02:24:15.470469-05:00"
-  },
-  {
-    "torneo": "Serie A",
-    "local": "Torino",
-    "visitante": "Venezia",
-    "cuota_local": "2.20",
-    "cuota_empate": "3.15",
-    "cuota_visitante": "3.20",
-    "mejor_cuota_local": "2.20",
-    "mejor_cuota_empate": "3.15",
-    "mejor_cuota_visitante": "3.20",
-    "odds_detalle": [],
-    "odds_source": "espn",
-    "odds_verified": true,
-    "hora_partido": "09:00",
-    "fecha_partido": "2027-01-02 09:00:00",
-    "match_datetime": "2027-01-02T09:00:00-05:00",
-    "live": false,
-    "minute": "0",
-    "score": "0-0",
-    "status": "Scheduled",
-    "time_text": "",
-    "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2027-01-02T02:24:15.470487-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.782577-05:00"
   },
   {
     "torneo": "Premier League",
     "local": "Arsenal",
     "visitante": "Ipswich Town",
-    "cuota_local": "1.15",
-    "cuota_empate": "8.00",
-    "cuota_visitante": "18.00",
-    "mejor_cuota_local": "1.15",
-    "mejor_cuota_empate": "8.00",
-    "mejor_cuota_visitante": "18.00",
+    "cuota_local": "1.18",
+    "cuota_empate": "7.00",
+    "cuota_visitante": "16.00",
+    "mejor_cuota_local": "1.18",
+    "mejor_cuota_empate": "7.00",
+    "mejor_cuota_visitante": "16.00",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -309,7 +309,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2027-01-02T02:24:14.491486-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.782629-05:00"
   },
   {
     "torneo": "Premier League",
@@ -317,10 +317,10 @@
     "visitante": "Crystal Palace",
     "cuota_local": "1.56",
     "cuota_empate": "4.30",
-    "cuota_visitante": "5.75",
+    "cuota_visitante": "6.00",
     "mejor_cuota_local": "1.56",
     "mejor_cuota_empate": "4.30",
-    "mejor_cuota_visitante": "5.75",
+    "mejor_cuota_visitante": "6.00",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -333,18 +333,18 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2027-01-02T02:24:14.491503-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.782655-05:00"
   },
   {
     "torneo": "Premier League",
     "local": "Liverpool",
     "visitante": "Coventry City",
-    "cuota_local": "1.22",
+    "cuota_local": "1.21",
     "cuota_empate": "7.00",
-    "cuota_visitante": "11.00",
-    "mejor_cuota_local": "1.22",
+    "cuota_visitante": "12.00",
+    "mejor_cuota_local": "1.21",
     "mejor_cuota_empate": "7.00",
-    "mejor_cuota_visitante": "11.00",
+    "mejor_cuota_visitante": "12.00",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -357,17 +357,17 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2027-01-02T02:24:14.491518-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.782677-05:00"
   },
   {
     "torneo": "Premier League",
     "local": "Nottingham Forest",
     "visitante": "Fulham",
-    "cuota_local": "1.91",
-    "cuota_empate": "3.45",
+    "cuota_local": "1.95",
+    "cuota_empate": "3.30",
     "cuota_visitante": "4.30",
-    "mejor_cuota_local": "1.91",
-    "mejor_cuota_empate": "3.45",
+    "mejor_cuota_local": "1.95",
+    "mejor_cuota_empate": "3.30",
     "mejor_cuota_visitante": "4.30",
     "odds_detalle": [],
     "odds_source": "espn",
@@ -381,18 +381,18 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2027-01-02T02:24:14.491532-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.782697-05:00"
   },
   {
     "torneo": "Premier League",
     "local": "Sunderland",
     "visitante": "Hull City",
-    "cuota_local": "2.00",
-    "cuota_empate": "3.15",
-    "cuota_visitante": "4.40",
-    "mejor_cuota_local": "2.00",
-    "mejor_cuota_empate": "3.15",
-    "mejor_cuota_visitante": "4.40",
+    "cuota_local": "1.91",
+    "cuota_empate": "3.20",
+    "cuota_visitante": "4.60",
+    "mejor_cuota_local": "1.91",
+    "mejor_cuota_empate": "3.20",
+    "mejor_cuota_visitante": "4.60",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -405,7 +405,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2027-01-02T02:24:14.491546-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.782719-05:00"
   },
   {
     "torneo": "Serie A",
@@ -413,10 +413,10 @@
     "visitante": "Frosinone",
     "cuota_local": "1.38",
     "cuota_empate": "5.50",
-    "cuota_visitante": "5.75",
+    "cuota_visitante": "6.00",
     "mejor_cuota_local": "1.38",
     "mejor_cuota_empate": "5.50",
-    "mejor_cuota_visitante": "5.75",
+    "mejor_cuota_visitante": "6.00",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -429,7 +429,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2027-01-02T02:24:15.470503-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.726634-05:00"
   },
   {
     "torneo": "Premier League",
@@ -437,10 +437,10 @@
     "visitante": "Aston Villa",
     "cuota_local": "2.20",
     "cuota_empate": "3.65",
-    "cuota_visitante": "3.10",
+    "cuota_visitante": "3.20",
     "mejor_cuota_local": "2.20",
     "mejor_cuota_empate": "3.65",
-    "mejor_cuota_visitante": "3.10",
+    "mejor_cuota_visitante": "3.20",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -453,18 +453,18 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2027-01-02T02:24:14.491560-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.782740-05:00"
   },
   {
     "torneo": "Serie A",
     "local": "Monza",
     "visitante": "AC Milan",
-    "cuota_local": "3.95",
-    "cuota_empate": "3.50",
-    "cuota_visitante": "1.83",
-    "mejor_cuota_local": "3.95",
-    "mejor_cuota_empate": "3.50",
-    "mejor_cuota_visitante": "1.83",
+    "cuota_local": "3.85",
+    "cuota_empate": "3.45",
+    "cuota_visitante": "1.87",
+    "mejor_cuota_local": "3.85",
+    "mejor_cuota_empate": "3.45",
+    "mejor_cuota_visitante": "1.87",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -477,7 +477,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270102",
-    "fecha_scrape": "2027-01-02T02:24:15.470519-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.726657-05:00"
   },
   {
     "torneo": "Serie A",
@@ -501,17 +501,17 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2027-01-02T02:24:15.544708-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.850190-05:00"
   },
   {
     "torneo": "Premier League",
     "local": "Chelsea",
     "visitante": "Newcastle United",
-    "cuota_local": "1.77",
-    "cuota_empate": "4.10",
+    "cuota_local": "1.80",
+    "cuota_empate": "4.00",
     "cuota_visitante": "4.20",
-    "mejor_cuota_local": "1.77",
-    "mejor_cuota_empate": "4.10",
+    "mejor_cuota_local": "1.80",
+    "mejor_cuota_empate": "4.00",
     "mejor_cuota_visitante": "4.20",
     "odds_detalle": [],
     "odds_source": "espn",
@@ -525,7 +525,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2027-01-02T02:24:14.571019-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.852818-05:00"
   },
   {
     "torneo": "Serie A",
@@ -549,7 +549,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2027-01-02T02:24:15.544733-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.850222-05:00"
   },
   {
     "torneo": "Serie A",
@@ -573,7 +573,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2027-01-02T02:24:15.544749-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.850247-05:00"
   },
   {
     "torneo": "Premier League",
@@ -597,18 +597,18 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2027-01-02T02:24:14.571043-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.852849-05:00"
   },
   {
     "torneo": "Serie A",
     "local": "Parma",
     "visitante": "Napoli",
     "cuota_local": "7.00",
-    "cuota_empate": "4.70",
-    "cuota_visitante": "1.38",
+    "cuota_empate": "4.60",
+    "cuota_visitante": "1.39",
     "mejor_cuota_local": "7.00",
-    "mejor_cuota_empate": "4.70",
-    "mejor_cuota_visitante": "1.38",
+    "mejor_cuota_empate": "4.60",
+    "mejor_cuota_visitante": "1.39",
     "odds_detalle": [],
     "odds_source": "espn",
     "odds_verified": true,
@@ -621,7 +621,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2027-01-02T02:24:15.544764-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.850272-05:00"
   },
   {
     "torneo": "Serie A",
@@ -645,7 +645,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270103",
-    "fecha_scrape": "2027-01-02T02:24:15.544780-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.850294-05:00"
   },
   {
     "torneo": "Serie A",
@@ -669,7 +669,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2027-01-02T02:24:15.701991-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.983935-05:00"
   },
   {
     "torneo": "Serie A",
@@ -693,7 +693,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2027-01-02T02:24:15.702028-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.983970-05:00"
   },
   {
     "torneo": "Premier League",
@@ -717,7 +717,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2027-01-02T02:24:14.763475-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.990349-05:00"
   },
   {
     "torneo": "Premier League",
@@ -741,7 +741,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2027-01-02T02:24:14.763500-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.990381-05:00"
   },
   {
     "torneo": "Premier League",
@@ -765,7 +765,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2027-01-02T02:24:14.763516-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.990404-05:00"
   },
   {
     "torneo": "Premier League",
@@ -789,7 +789,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2027-01-02T02:24:14.763532-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.990425-05:00"
   },
   {
     "torneo": "Serie A",
@@ -813,7 +813,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2027-01-02T02:24:15.702045-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.983995-05:00"
   },
   {
     "torneo": "Premier League",
@@ -837,7 +837,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270105",
-    "fecha_scrape": "2027-01-02T02:24:14.763545-05:00"
+    "fecha_scrape": "2027-01-02T09:44:09.990445-05:00"
   },
   {
     "torneo": "Serie A",
@@ -861,7 +861,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270106",
-    "fecha_scrape": "2027-01-02T02:24:15.777662-05:00"
+    "fecha_scrape": "2027-01-02T09:44:11.110018-05:00"
   },
   {
     "torneo": "Serie A",
@@ -885,7 +885,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270106",
-    "fecha_scrape": "2027-01-02T02:24:15.777686-05:00"
+    "fecha_scrape": "2027-01-02T09:44:11.110049-05:00"
   },
   {
     "torneo": "Serie A",
@@ -909,7 +909,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270106",
-    "fecha_scrape": "2027-01-02T02:24:15.777702-05:00"
+    "fecha_scrape": "2027-01-02T09:44:11.110072-05:00"
   },
   {
     "torneo": "Serie A",
@@ -933,7 +933,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270106",
-    "fecha_scrape": "2027-01-02T02:24:15.777716-05:00"
+    "fecha_scrape": "2027-01-02T09:44:11.110093-05:00"
   },
   {
     "torneo": "Premier League",
@@ -957,7 +957,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270106",
-    "fecha_scrape": "2027-01-02T02:24:14.853782-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.081095-05:00"
   },
   {
     "torneo": "Premier League",
@@ -981,7 +981,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270106",
-    "fecha_scrape": "2027-01-02T02:24:14.853806-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.081127-05:00"
   },
   {
     "torneo": "Premier League",
@@ -1005,7 +1005,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270106",
-    "fecha_scrape": "2027-01-02T02:24:14.853822-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.081150-05:00"
   },
   {
     "torneo": "Serie A",
@@ -1029,7 +1029,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270106",
-    "fecha_scrape": "2027-01-02T02:24:15.777732-05:00"
+    "fecha_scrape": "2027-01-02T09:44:11.110115-05:00"
   },
   {
     "torneo": "Premier League",
@@ -1053,7 +1053,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270106",
-    "fecha_scrape": "2027-01-02T02:24:14.853836-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.081171-05:00"
   },
   {
     "torneo": "Serie A",
@@ -1077,7 +1077,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270107",
-    "fecha_scrape": "2027-01-02T02:24:15.875847-05:00"
+    "fecha_scrape": "2027-01-02T09:44:11.204977-05:00"
   },
   {
     "torneo": "Serie A",
@@ -1101,7 +1101,7 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ITA.1/scoreboard?dates=20270107",
-    "fecha_scrape": "2027-01-02T02:24:15.875872-05:00"
+    "fecha_scrape": "2027-01-02T09:44:11.205009-05:00"
   },
   {
     "torneo": "Premier League",
@@ -1125,6 +1125,6 @@
     "status": "Scheduled",
     "time_text": "",
     "fuente_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ENG.1/scoreboard?dates=20270107",
-    "fecha_scrape": "2027-01-02T02:24:15.067424-05:00"
+    "fecha_scrape": "2027-01-02T09:44:10.191980-05:00"
   }
 ]
